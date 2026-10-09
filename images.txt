@@ -1,1 +1,1 @@
-zhaojun1998/zfile:latest
+docker.elastic.co/elasticsearch/elasticsearch:9.5.5
