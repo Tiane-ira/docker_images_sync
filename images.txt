@@ -1,1 +1,1 @@
-docker.elastic.co/elasticsearch/elasticsearch:9.5.5
+ubuntu:24.04
