@@ -1,1 +1,1 @@
-gotenberg/gotenberg:9-libreoffice
+gotenberg/gotenberg:9
