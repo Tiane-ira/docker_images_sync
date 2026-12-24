@@ -1,1 +1,1 @@
-songloft/songloft:latest
+gotenberg/gotenberg:8
